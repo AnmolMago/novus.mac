@@ -39,9 +39,3 @@ alias git=hub
 
 # Default to python3
 alias python="python3"
-
-alias start="gcloud compute instances start"
-alias stop="gcloud compute instances stop"
-alias gssh="gcloud compute ssh"
-
-alias code="code-fb"

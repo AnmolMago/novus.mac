@@ -38,6 +38,7 @@ fi
 
 # Setup brew autoupdating
 brew tap domt4/autoupdate
+brew trust --command domt4/autoupdate/autoupdate
 brew autoupdate --start --upgrade --clean
 
 # Update brew only once for the whole script
@@ -106,7 +107,7 @@ if confirm "Install brew cask apps"; then
 
   log_header "Installing cask apps..."
   brew tap homebrew/cask-versions
-  declare -a brew_cask_formulae=("iterm2" "google-chrome" "discord" "spotify" "caffeine" )
+  declare -a brew_cask_formulae=("ghostty" "iterm2" "google-chrome" "visual-studio-code" "spotify" "caffeine" "hub" "github")
   brew install $( printf "%s " "${brew_cask_formulae[@]}" )
 fi
 
